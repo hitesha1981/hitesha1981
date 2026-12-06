@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/terminal.svg?v=1796451230" width="800px" alt="Terminal Animation">
+  <img src="assets/terminal.svg?v=1796536725" width="800px" alt="Terminal Animation">
 </p>
 
 <p align="center">
